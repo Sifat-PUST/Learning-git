@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- npx tailwindcss -i ./src/input.css -o ./dist/style.css --watch -->
+</head>
+<body>
+    <section class="bg-[url('../img/gmap.jpg')] h-screen w-full bg-cover bg-center font-cas">
+        <nav class="flex justify-between items-center mx-10  ">
+            <div class="logo text-4xl">
+                <div><span class="text-cyan-300">my</span><span class="text-green-400">Surveyor</span></div>
+            </div>
+            <div class="list  text-white uppercase ">
+                <ul class="flex flex-col md:flex-row  gap-5 fixed top-5 md:top-0 right-0 bg-emerald-700 md:bg-transparent p-5 md:p-0 md:static right-[-100%]">
+                    <div class="md:hidden text-center">
+                        <i class="fa-solid fa-xmark"></i>
+                    </div>
+                    <a href="#">Home</a></li>
+                    <a href="#">About</a></li>
+                    <a href="#">Contact us</a></li>
+                </ul>
+                <div class="md:hidden">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+
+        <div class="text-white text-center leading-10 mt-[40%] animate-pulse">
+            <div class="text-5xl">This is the web Application of BD.. Land Survior</div>
+            <p class="text-2xl">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fuga aspernatur amet quod vero beatae! Maxime.</p>
+            <input type="button" value="Calculate" class="bg-blue-400 mt-5 px-5 py-2 text-[20px] cursor-pointer animate-bounce">
+        </div>
+
+    </section>
+</body>
+</html>
